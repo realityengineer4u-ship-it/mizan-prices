@@ -1,15 +1,15 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "EG": {
   "steel": {
    "v": 39750,
-   "src_ar": "نشرات 2026-12-06: عز 40,850 · بشاي 40,200 · السويس 39,950 · الجارحي 39,200 · المصريين 38,500 · المراكبي 39,800",
-   "src_en": "Bulletins 2026-12-06: Ezz 40,850 · Beshay 40,200 · Suez 39,950 · El Garhy 39,200 · Egyptian Steel 38,500 · El Marakby 39,800"
+   "src_ar": "نشرات 2026-12-07: عز 40,850 · بشاي 40,200 · السويس 39,950 · الجارحي 39,200 · المصريين 38,500 · المراكبي 39,800",
+   "src_en": "Bulletins 2026-12-07: Ezz 40,850 · Beshay 40,200 · Suez 39,950 · El Garhy 39,200 · Egyptian Steel 38,500 · El Marakby 39,800"
   },
   "cement": {
-   "v": 3900,
-   "src_ar": "نشرات 2026-12-06: متوسط الطن ~3,900",
-   "src_en": "Bulletins 2026-12-06: average ~3,900 per ton"
+   "v": 4000,
+   "src_ar": "نشرات 2026-12-07: متوسط الطن ~4,000",
+   "src_en": "Bulletins 2026-12-07: average ~4,000 per ton"
   },
   "brick": {
    "v": 4600,
@@ -56,9 +56,9 @@
  },
  "SA": {
   "steel": {
-   "v": 2940,
-   "src_ar": "مدار 2026-12-06: الراجحي 2,940 · سابك 2,940",
-   "src_en": "Madar 2026-12-06: Al Rajhi 2,940 · SABIC 2,940"
+   "v": 2840,
+   "src_ar": "مدار 2026-12-07: الراجحي 2,835 · سابك 2,835",
+   "src_en": "Madar 2026-12-07: Al Rajhi 2,835 · SABIC 2,835"
   },
   "readymix": {
    "v": 255,
@@ -79,13 +79,13 @@
  "IN": {
   "steel": {
    "v": 75300,
-   "src_ar": "OfBusiness 2026-12-06: TMT Fe500D ماركات رئيسية 63,800 + GST 18%",
-   "src_en": "OfBusiness 2026-12-06: primary TMT Fe500D 63,800 + 18% GST"
+   "src_ar": "OfBusiness 2026-12-07: TMT Fe500D ماركات رئيسية 63,800 + GST 18%",
+   "src_en": "OfBusiness 2026-12-07: primary TMT Fe500D 63,800 + 18% GST"
   },
   "diesel": {
    "v": 95.2,
-   "src_ar": "سعر الديزل في دلهي 2026-12-06: 95.2",
-   "src_en": "Delhi diesel price 2026-12-06: 95.2"
+   "src_ar": "سعر الديزل في دلهي 2026-12-07: 95.2",
+   "src_en": "Delhi diesel price 2026-12-07: 95.2"
   }
  }
 }
