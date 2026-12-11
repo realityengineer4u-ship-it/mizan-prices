@@ -1,61 +1,57 @@
-2026-12-10T20:00:02.196Z
-feed www.bing.com (6) -> www.bing.com
+2026-12-11T21:12:54.292Z
+feed www.bing.com (8) -> www.bing.com
 feed www.bing.com (3) -> www.bing.com
-feed www.bing.com (10) -> www.bing.com
 feed news.google.com (0) -> 
-EG article 6 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04ae01ba47218fbea
-EG article 4 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04ae01ba47218fbea
-EG article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04ae01ba47218fbea
+EG article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c673dc5464658acb69
+EG article 6 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c673dc5464658acb69
+EG article 6 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c673dc5464658acb69
+EG article 6 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c673dc5464658acb69
+EG article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c673dc5464658acb69
 EG skip: 403 http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&t
-EG article 6 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04ae01ba47218fbea
-EG article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04ae01ba47218fbea
-EG article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04af3460413c960d3
-EG article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04af3460413c960d3
-EG article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04af3460413c960d3
-EG article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04aff88b47028c62f
-EG article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04aff88b47028c62f
-EG article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04aff88b47028c62f
+EG article 4 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c673dc5464658acb69
+EG article 6 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c673dc5464658acb69
+EG article 6 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c673e13884537bd524
+EG skip: 403 http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&t
+EG skip: 403 http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&t
 feed www.bing.com (7) -> www.bing.com
-feed www.bing.com (6) -> www.bing.com
+feed www.bing.com (0) -> 
 feed news.google.com (0) -> 
-cement 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04b3086d4ed69e8d8
-cement 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04b3086d4ed69e8d8
-cement 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04b3086d4ed69e8d8
-cement 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04b3086d4ed69e8d8
-cement 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04b3086d4ed69e8d8
-cement 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04b3086d4ed69e8d8
+feed news.google.com (0) -> 
+cement 4 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c67442a8f485997af3
+cement 4 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c67442a8f485997af3
+cement 4 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c67442a8f485997af3
+cement 1 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c67442a8f485997af3
 cement skip: 403 http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&t
-cement 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04b39c8c470f9f9b5
-cement 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04b39c8c470f9f9b5
-cement 4 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04b39c8c470f9f9b5
-cement 1 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04b39c8c470f9f9b5
-cement 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04b39c8c470f9f9b5
+cement 4 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c67442a8f485997af3
+cement skip: 403 http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&t
 AE shop failed حديد الإمارات 12مم: 429 https://www.fepy.com/emirates-steel-12mm-x-12m
 AE shop failed حديد الإمارات 16مم: 429 https://www.fepy.com/emirates-steel-16mm-x-12m
-feed www.bing.com (5) -> www.bing.com
-feed www.bing.com (7) -> www.bing.com
+feed www.bing.com (6) -> www.bing.com
+feed www.bing.com (6) -> www.bing.com
 feed news.google.com (0) -> 
-AE article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04b6da6f468f8e279
-AE article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04b6da6f468f8e279
+AE article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c67488b1645ad8d2a7
+AE article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c67488b1645ad8d2a7
+AE skip: 403 http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&t
+AE article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c67488b1645ad8d2a7
+AE article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c67488b1645ad8d2a7
+AE skip: 403 http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&t
+AE article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c6748169c41a6a07ef
+AE article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c6748169c41a6a07ef
 AE skip: 403 http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&t
 AE skip: 403 http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&t
-AE article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04b6da6f468f8e279
-AE article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04b64b7742fc91aab
-AE article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04b64b7742fc91aab
 AE skip: 403 http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&t
-AE article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04b64b7742fc91aab
-AE article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04b64b7742fc91aab
-AE skip: 403 http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&t
-AE skip: 403 http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&t
+AE article 0 hits: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c6748169c41a6a07ef
 AE steel: not enough mills {}
 SA shop الراجحي: 2835
 SA shop سابك: 2835
-feed www.bing.com (10) -> www.bing.com
+feed www.bing.com (4) -> www.bing.com
+feed www.bing.com (0) -> 
 feed news.google.com (0) -> 
-EG diesel hits 22.5: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04bb1f0
-EG diesel skip: 403 http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04bb1f0a473ba12d8cc9690f5b47&url=https%3a%2f%2felbaladtv.net%2f%25d9%2582%25d8%25a7%25d8%25a6%25d9%2585%25d8%25a9-%25d8%25a3%25d8%25b3%25d8%25b9%25d8%25a7%25d8%25b1-%25d8%25a7%25d9%2584%25d8%25a8%25d9%2586%25d8%25b2%25d9%258a%25d9%2586-%25d9%2588%25d8%25a7%25d9%2584%25d8%25b3%25d9%2588%25d9%2584%25d8%25a7%25d8%25b1-%25d8%25a7%25d9%2584%25d8%25ac%25d8%25af%25d9%258a%25d8%25af%25d8%25a9&c=369953412308916634&mkt=ar-eg
-EG diesel hits 22.5: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04bb1f0
-EG diesel hits 22.5,22.5: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b04bb1f0
+feed news.google.com (0) -> 
+EG diesel skip: 403 http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c674e619a40dc9ad40be8818870e1&url=https%3a%2f%2felbaladtv.net%2f%25d9%2582%25d8%25a7%25d8%25a6%25d9%2585%25d8%25a9-%25d8%25a3%25d8%25b3%25d8%25b9%25d8%25a7%25d8%25b1-%25d8%25a7%25d9%2584%25d8%25a8%25d9%2586%25d8%25b2%25d9%258a%25d9%2586-%25d9%2588%25d8%25a7%25d9%2584%25d8%25b3%25d9%2588%25d9%2584%25d8%25a7%25d8%25b1-%25d8%25a7%25d9%2584%25d8%25ac%25d8%25af%25d9%258a%25d8%25af%25d8%25a9&c=369953412308916634&mkt=ar-eg
+EG diesel hits 22.5: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c674e619
+EG diesel skip: 403 http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c674e619a40dc9ad40be8818870e1&url=https%3a%2f%2fwww.alkhaleej.ae%2f2026-12-10%2f%25D9%2585%25D9%2586%25D9%2588%25D8%25B9%25D8%25A7%25D8%25AA%2f%25D9%2585%25D8%25AD%25D8%25B7%25D8%25A7%25D8%25AA%2f%25D8%25B2%25D9%258A%25D8%25A7%25D8%25AF%25D8%25A9-%25D8%25A3%25D8%25B3%25D8%25B9%25D8%25A7%25D8%25B1-%25D8%25A7%25D9%2584%25D8%25A8%25D9%2586%25D8%25B2%25D9%258A%25D9%2586-%25D9%2588%25D8%25A7%25D9%2584%25D8%25B3%25D9%2588%25D9%2584%25D8%25A7%25D8%25B1-%25D9%2581%25D9%258A-%25D9%2585%25D8%25B5%25D8%25B1%25D8%25AA%25D9%2581%25D8%25A7%25D8%25B5%25D9%258A%25D9%2584-%25D8%25A7%25D8%25AC%25D8%25AA%25D9%2585%25D8%25A7%25D8%25B9-%25D9%2584%25D8%25AC%25D9%2586%25D8%25A9-%25D8%25A7%25D9%2584%25D9%2588%25D9%2582%25D9%2588%25D8%25AF&c=3333670307756083929&mkt=ar-eg
+EG diesel: not enough data
 feed www.bing.com (0) -> 
 feed www.bing.com (0) -> 
 feed news.google.com (0) -> 
@@ -67,4 +63,4 @@ SA diesel: not enough data
 IN steel 2 prices: https://www.ofbusiness.com/prices/mild-steel/primary-tmt
 IN diesel 95.2: https://upstox.com/diesel-price/diesel-price-in-delhi/
 IN diesel 95.2: https://www.cardekho.com/diesel-price
-CHANGED=1 date=2026-12-10 auto={"EG":"steel:39750,cement:4000,diesel:22.5","AE":"","SA":"steel:2840","IN":"steel:72000,diesel:95.2"}
+CHANGED=1 date=2026-12-12 auto={"EG":"steel:39750,cement:3950","AE":"","SA":"steel:2840","IN":"steel:72000,diesel:95.2"}
