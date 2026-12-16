@@ -7,9 +7,9 @@
    "src_en": "Bulletins 2026-12-16: Ezz 40,850 · Beshay 40,200 · Suez 39,950 · El Garhy 39,200 · Egyptian Steel 38,500 · El Marakby 39,800"
   },
   "cement": {
-   "v": 3900,
-   "src_ar": "نشرات 2026-12-16: متوسط الطن ~3,900",
-   "src_en": "Bulletins 2026-12-16: average ~3,900 per ton"
+   "v": 3800,
+   "src_ar": "نشرات 2026-12-16: متوسط الطن ~3,800",
+   "src_en": "Bulletins 2026-12-16: average ~3,800 per ton"
   },
   "brick": {
    "v": 4600,
@@ -57,8 +57,8 @@
  "SA": {
   "steel": {
    "v": 2840,
-   "src_ar": "مدار 2026-12-15: الراجحي 2,835 · سابك 2,835",
-   "src_en": "Madar 2026-12-15: Al Rajhi 2,835 · SABIC 2,835"
+   "src_ar": "مدار 2026-12-16: الراجحي 2,835 · سابك 2,835",
+   "src_en": "Madar 2026-12-16: Al Rajhi 2,835 · SABIC 2,835"
   },
   "readymix": {
    "v": 255,

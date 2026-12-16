@@ -1,5 +1,5 @@
 npm notice
-npm notice 📦  mizan-bina-prices@1.0.92
+npm notice 📦  mizan-bina-prices@1.0.93
 npm notice Tarball Contents
 npm notice 1.9kB README.md
 npm notice 2.7kB data/current.json
@@ -7,22 +7,22 @@ npm notice 355B package.json
 npm notice 2.4kB prices.js
 npm notice Tarball Details
 npm notice name: mizan-bina-prices
-npm notice version: 1.0.92
-npm notice filename: mizan-bina-prices-1.0.92.tgz
+npm notice version: 1.0.93
+npm notice filename: mizan-bina-prices-1.0.93.tgz
 npm notice package size: 2.5 kB
 npm notice unpacked size: 7.4 kB
-npm notice shasum: edffbf6fba3ed2928a366e1192248931af7ad034
-npm notice integrity: sha512-Kl2RXjtX8/bzX[...]ZcI92mN/W3HVA==
+npm notice shasum: 0c1fcc00d194c42770b97080655ae1e364ce1911
+npm notice integrity: sha512-m0dlk3zbXdTEC[...]yMFNEbl0XcQpA==
 npm notice total files: 4
 npm notice
 npm notice Publishing to https://registry.npmjs.org/ with tag latest and public access
 npm notice Your package is being processed and may take a few minutes to become available.
-+ mizan-bina-prices@1.0.92
++ mizan-bina-prices@1.0.93
 npm exit: 0
 {
-  "id": "AFg2ciTFQhoEhGwg",
+  "id": "8ggSvcyvGD13gsgL",
   "status": "finished",
-  "timestamp": "2026-12-16T00:39:35.143Z",
+  "timestamp": "2026-12-16T15:35:10.276Z",
   "paths": {
     "/npm/mizan-bina-prices@latest/prices.js": {
       "throttled": false,
