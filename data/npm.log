@@ -1,5 +1,5 @@
 npm notice
-npm notice 📦  mizan-bina-prices@1.0.105
+npm notice 📦  mizan-bina-prices@1.0.106
 npm notice Tarball Contents
 npm notice 1.9kB README.md
 npm notice 2.7kB data/current.json
@@ -7,28 +7,28 @@ npm notice 356B package.json
 npm notice 2.4kB prices.js
 npm notice Tarball Details
 npm notice name: mizan-bina-prices
-npm notice version: 1.0.105
-npm notice filename: mizan-bina-prices-1.0.105.tgz
+npm notice version: 1.0.106
+npm notice filename: mizan-bina-prices-1.0.106.tgz
 npm notice package size: 2.5 kB
 npm notice unpacked size: 7.4 kB
-npm notice shasum: 1d514c114d983bff224364f9b93392f5d3247b56
-npm notice integrity: sha512-H3uyHduOsaCrl[...]/PfY8aSkm/6Cg==
+npm notice shasum: e72f14c87d1cc92f7f668b01234344c2951c0046
+npm notice integrity: sha512-BA/rY4JpAcavM[...]09/bJ5z3iuOGg==
 npm notice total files: 4
 npm notice
 npm notice Publishing to https://registry.npmjs.org/ with tag latest and public access
 npm error code E404
 npm error 404 Not Found - PUT https://registry.npmjs.org/mizan-bina-prices - Not found
 npm error 404
-npm error 404  'mizan-bina-prices@1.0.105' is not in this registry.
+npm error 404  'mizan-bina-prices@1.0.106' is not in this registry.
 npm error 404
 npm error 404 Note that you can also install from a
 npm error 404 tarball, folder, http url, or git url.
-npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-28T13_35_00_504Z-debug-0.log
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-29T12_56_27_655Z-debug-0.log
 npm exit: 1
 {
-  "id": "efKF09eziHWjupWW",
+  "id": "Fj6mpuGdTqhhMMz4",
   "status": "finished",
-  "timestamp": "2026-12-28T13:37:02.495Z",
+  "timestamp": "2026-12-29T12:58:29.020Z",
   "paths": {
     "/npm/mizan-bina-prices@latest/prices.js": {
       "throttled": false,
